@@ -1,0 +1,33 @@
+include ~/.config/i3/config.d/appearance.conf
+include ~/.config/i3/config.d/execs.conf
+include ~/.config/i3/config.d/gaps.conf
+include ~/.config/i3/config.d/keybinds.conf
+include ~/.config/i3/config.d/windows.conf
+
+font pango:monospace 12
+
+
+
+# i3 bar configuration
+bar {
+    tray_output none
+    status_command i3status
+    position top
+    font pango:monospace 14
+    separator_symbol " | "
+
+colors {
+
+        background #3a3a3a
+        statusline #ffffff
+        separator  #ffffff
+
+
+
+        #                  Borda    Fundo    Texto
+
+        focused_workspace  #5294e2 #5294e2 #000000
+        active_workspace   #3a3a3a #3a3a3a #ffffff
+        inactive_workspace #3a3a3a #3a3a3a #ffffff
+        urgent_workspace   #ff5555 #ff5555 #ffffff    }
+    }
